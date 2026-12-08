@@ -6,59 +6,68 @@
 </head>
 <body>
     <h1>SALGO'S FOOD PLACE</h1>
-    <HR></HR>
-    <P>WELCOME TO SALGO'S FOOD PLACE - WHERE GOOD FOOD LIVES</P>
-<h2>OUR MENU</h2>
-<OL>
-<LI>RICE</LI>
-<ul>
-    <li>Jollof rice</li>
-    <li>fried rice</li>
-    <li>coconut rice</li>
-    <li>pineapple rice</li>
-    <li>asun rice</li>
-    <li>ofada rice</li>
-</ul>
-<LI>Yam and egg sauce</LI>
-<li>Spagetti</li>
-<ul>
-    <li>native spagetti</li>
-    <li>spagetti bolognese</li>
-    <li>spagetti and sauce</li>
-</ul>
-<li>Swallow</li>
-<ul>
-    <li>pounded yam</li>
-    <li>amala</li>
-    <li>semo</li>
-    <li>eba</li>
-    <li>wheat</li>
-    <li>starch</li>
-</ul> 
-<li>fries</li>
-<ul>
-    <li>yam fries</li>
-    <li>potato fries</li>
-    <ul>
-        <li>sweet potato</li>
-        <li>irish potato</li>
-    </ul>
-</ul>
-<li>Snacks</li>
-<ul>
-    <li>okpa</li>
-    <li>cookies</li>
-    <li>masa</li>
-    <li>egg roll</li>
-</ul>
-<li>Protein</li>
-<ul>
-    <li>chicken</li>
-    <ul>
-        <li>wings</li>
-        <li>drum stick</li>
-    </ul>
-</ul>
-</OL>    
+    <hr>
+    <p>WELCOME TO SALGO'S FOOD PLACE - WHERE GOOD FOOD LIVES!</p>
+
+    <h2>OUR MENU</h2>
+    <ol>
+        <li>RICE
+            <ul>
+                <li>Jollof rice</li>
+                <li>Fried rice</li>
+                <li>Coconut rice</li>
+                <li>Pineapple rice</li>
+                <li>Asun rice</li>
+                <li>Ofada rice</li>
+            </ul>
+        </li>
+        <li>Yam and egg sauce</li>
+        <li>Spaghetti
+            <ul>
+                <li>Native spaghetti</li>
+                <li>Spaghetti bolognese</li>
+                <li>Spaghetti and sauce</li>
+            </ul>
+        </li>
+        <li>Swallow
+            <ul>
+                <li>Pounded yam</li>
+                <li>Amala</li>
+                <li>Semo</li>
+                <li>Eba</li>
+                <li>Wheat</li>
+                <li>Starch</li>
+            </ul>
+        </li>
+        <li>Fries
+            <ul>
+                <li>Yam fries</li>
+                <li>Potato fries
+                    <ul>
+                        <li>Sweet potato</li>
+                        <li>Irish potato</li>
+                    </ul>
+                </li>
+            </ul>
+        </li>
+        <li>Snacks
+            <ul>
+                <li>Okpa</li>
+                <li>Cookies</li>
+                <li>Masa</li>
+                <li>Egg roll</li>
+            </ul>
+        </li>
+        <li>Protein
+            <ul>
+                <li>Chicken
+                    <ul>
+                        <li>Wings</li>
+                        <li>Drum stick</li>
+                    </ul>
+                </li>
+            </ul>
+        </li>
+    </ol>
 </body>
 </html>
