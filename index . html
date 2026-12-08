@@ -6,6 +6,7 @@
     <HR></HR>
 </head>
 <body>
+<h1>SALGO'S FOOD PLACE</hi>
 <h2>OUR MENU</h2>
 <OL>
 <LI>RICE</LI>
@@ -56,6 +57,7 @@
         <li>wings</li>
         <li>drum stick</li>
     </ul>
+
 </ul>
 </OL>    
 </body>
