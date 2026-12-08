@@ -2,11 +2,12 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <H1>SALGO'S FOOD PLACE</H1>
-    <HR></HR>
+    <title>SALGO'S FOOD PLACE</title>
 </head>
 <body>
-<h1>SALGO'S FOOD PLACE</hi>
+    <h1>SALGO'S FOOD PLACE</h1>
+    <HR></HR>
+    <P>WELCOME TO SALGO'S FOOD PLACE - WHERE GOOD FOOD LIVES</P>
 <h2>OUR MENU</h2>
 <OL>
 <LI>RICE</LI>
@@ -57,7 +58,6 @@
         <li>wings</li>
         <li>drum stick</li>
     </ul>
-
 </ul>
 </OL>    
 </body>
