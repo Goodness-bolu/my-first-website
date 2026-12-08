@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <H1>SALGO'S FOOD PLACE</H1>
+    <HR></HR>
+</head>
+<body>
+<h2>OUR MENU</h2>
+<OL>
+<LI>RICE</LI>
+<ul>
+    <li>Jollof rice</li>
+    <li>fried rice</li>
+    <li>coconut rice</li>
+    <li>pineapple rice</li>
+    <li>asun rice</li>
+    <li>ofada rice</li>
+</ul>
+<LI>Yam and egg sauce</LI>
+<li>Spagetti</li>
+<ul>
+    <li>native spagetti</li>
+    <li>spagetti bolognese</li>
+    <li>spagetti and sauce</li>
+</ul>
+<li>Swallow</li>
+<ul>
+    <li>pounded yam</li>
+    <li>amala</li>
+    <li>semo</li>
+    <li>eba</li>
+    <li>wheat</li>
+    <li>starch</li>
+</ul> 
+<li>fries</li>
+<ul>
+    <li>yam fries</li>
+    <li>potato fries</li>
+    <ul>
+        <li>sweet potato</li>
+        <li>irish potato</li>
+    </ul>
+</ul>
+<li>Snacks</li>
+<ul>
+    <li>okpa</li>
+    <li>cookies</li>
+    <li>masa</li>
+    <li>egg roll</li>
+</ul>
+<li>Protein</li>
+<ul>
+    <li>chicken</li>
+    <ul>
+        <li>wings</li>
+        <li>drum stick</li>
+    </ul>
+</ul>
+</OL>    
+</body>
+</html>
